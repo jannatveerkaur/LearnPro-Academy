@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SmartLMS</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>LearnPro Academy</h1>
+    <nav>
+      <ul>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#announcements">Announcements</a></li>
+        <li><a href="#login">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <h2>Empowering Your Learning Journey</h2>
+    <p>Access top courses, updates, and your learning dashboard—all in one place.</p>
+  </section>
+
+  <section id="courses">
+    <h2>Our Courses</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="python.jpeg" alt="Python Basics">
+        <h3>Python Basics</h3>
+        <p>Start coding with one of the most popular languages today.</p>
+      </div>
+      <div class="card">
+        <img src="web development1.jpeg" alt="Web Dev">
+        <h3>Web Development</h3>
+        <p>Learn HTML, CSS, and JavaScript to build modern websites.</p>
+      </div>
+      <div class="card">
+        <img src="dsa.png" alt="DSA">
+        <h3>Data Structures</h3>
+        <p>Master lists, trees, and algorithmic logic for coding interviews.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="announcements">
+    <h2>Latest Announcements</h2>
+    <ul class="announcements-list">
+      <li>📢 Mid-Term Exam on June 10</li>
+      <li>📢 New Course: Machine Learning Basics</li>
+      <li>📢 Assignment 3 Deadline Extended</li>
+    </ul>
+  </section>
+
+  <section id="login">
+    <h2>User Login</h2>
+    <form onsubmit="return handleLogin(event)">
+      <input type="text" id="username" placeholder="Username" required />
+      <input type="password" id="password" placeholder="Password" required />
+      <button type="submit">Login</button>
+    </form>
+    <p id="login-message"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 LearnPro Academy. All rights reserved.</p>
+  </footer>
+</body>
+</html>
